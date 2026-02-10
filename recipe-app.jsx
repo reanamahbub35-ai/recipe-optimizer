@@ -59,7 +59,7 @@ const RecipeApp = () => {
       const doc = parser.parseFromString(html, 'text/html');
       const pageText = doc.body.innerText.substring(0, 5000); // Limit to first 5000 chars
       
-      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyPlaceholder-Key-Will-Go-Here`, {
+      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyBZNKUGhHPOeHUDowMbfaBN7J9JoRuS1sU`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -130,7 +130,7 @@ ${pageText}`
     setView('recommend');
     
     try {
-      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyPlaceholder-Key-Will-Go-Here`, {
+      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyBZNKUGhHPOeHUDowMbfaBN7J9JoRuS1sU`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
